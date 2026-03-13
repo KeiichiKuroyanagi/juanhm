@@ -1,47 +1,52 @@
-# 🧠 JuanHM: AI Document Intelligence Engine
+# 👋 I'm Keiichi Kuroyanagi (黒柳 敬一)
 
-[![AI Engineering](https://img.shields.io/badge/Focus-AI%20Engineering-blue.svg)]()
-[![OpenAI](https://img.shields.io/badge/Tech-OpenAI%20%2F%20GPT--4o-green.svg)]()
-[![Computer Vision](https://img.shields.io/badge/Tech-OCR%20%2F%20Vision-orange.svg)]()
+### Artificial Intelligence Engineer | MSc Keio University | Kaggle & KDD Cup Prize Winner
 
-**JuanHM** is a production-grade **AI Document Intelligence Engine** designed to automate the extraction, analysis, and semantic understanding of complex documents. It bridges the gap between raw unstructured data (PDFs, images) and structured, actionable insights using state-of-the-art Deep Learning and LLMs.
+I am a Tokyo-based **Artificial Intelligence Engineer** with a deep research background in Condensed Matter Physics and a career dedicated to pushing the boundaries of Deep Learning, Computer Vision, and Generative AI. Currently at **Idein Inc.**, I specialize in building scalable AI systems and high-performance research-driven solutions.
 
-## 🌟 Key Features
-
-- **Automated Document Parsing:** Integrated OCR (Optical Character Recognition) to extract text from scanned images and PDFs.
-- **Semantic Search & RAG:** Built-in vector database support for high-precision semantic search across indexed documents.
-- **LLM-Based Summarization:** Intelligent, context-aware summarization using GPT-4o and LangChain.
-- **Metadata Extraction:** Automatically identifies and extracts key entities (dates, amounts, names) from unstructured text.
-- **Scalable Pipeline:** Modular architecture optimized for both batch processing and real-time inference.
-
-## 🛠️ System Architecture
-
-1.  **Ingestion:** Highly-efficient document loading and text normalization.
-2.  **Vision Layer:** OCR-driven text extraction with layout awareness.
-3.  **Embedding Engine:** Vectorization of text chunks for semantic indexing.
-4.  **Inference Layer:** LLM-powered analysis, summarization, and query resolution.
-
-## 🚀 Getting Started
-
-`ash
-# Clone the repository
-git clone https://github.com/juan19808/juanhm.git
-
-# Install requirements
-pip install -r requirements.txt
-
-# Configure your API keys
-export OPENAI_API_KEY='your-key-here'
-
-# Run the analysis engine
-python main.py --input data/report.pdf --action summarize
-`
-
-## 📜 Roadmap
-
-- [ ] Support for multi-lingual OCR in over 50 languages.
-- [ ] Integration with Graph Databases for cross-document relationship mapping.
-- [ ] Edge-deployment support for on-premise document security.
+With a Master's degree from **Keio University** and a foundation in theoretical science, I bridge the gap between complex research and production-grade AI.
 
 ---
-Developed with 🚀 by [Keiichi Kuroyanagi](https://www.linkedin.com/in/keiichi-kuroyanagi-24b606103/)
+
+### 🚀 Technical Expertise
+
+- **AI & Deep Learning:** Computer Vision (Object Detection, Segmentation), LLMs (OpenAI, ChatGPT), Face Landmark Detection, Face Recognition.
+- **Frameworks & Tools:** PyTorch, detectron2, mmdetection, Chainer, Flask, LangChain, Twilio.
+- **Data Science:** Kaggle (Airbnb 2nd Place), KDD Cup (6th Prize), SAS, R, Hadoop, Statistical Modeling.
+- **Infrastructure:** MLOps, Edge Deployment Optimization, OCR Accuracy Improvement.
+
+---
+
+### 💼 Professional Journey
+
+**Artificial Intelligence Engineer** | **Idein Inc.** (Sept 2024 – Present)  
+- Leading AI research and development within the AI Research Dept.
+
+**Lead Machine Learning Engineer** | **株式会社キャンサースキャン (CANCERSCAN)** (May 2023 – Aug 2024)  
+- Developed AI Call systems using LLMs (OpenAI) and Twilio for healthcare automation.
+
+**AI Research Engineer** | **Mobility Technologies Co., Ltd.** (Apr 2020 – Aug 2022)  
+- Key contributor to the KUU-DIFF project for map maintenance using drive recorder images (Mask R-CNN, MaskFormer).
+
+**AI Research Engineer** | **DeNA** (Sept 2018 – Mar 2020)  
+- Developed DRIVE CHART focusing on inattentive/drowsy detection and edge model lightweighting.
+
+---
+
+### 🏆 Honors & Awards
+- **Kaggle - Airbnb New User Bookings Challenge:** 2nd Place (Prize Winner)
+- **KDD Cup 2015:** 6th Prize (Predicting dropouts in MOOC)
+
+---
+
+### 📚 Authoring & Community
+- **データサイエンティスト養成読本** (Data Scientist Training Book Series)
+- **Software Design:** "Machine Learning for Business Transformation"
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [Keiichi Kuroyanagi](https://www.linkedin.com/in/keiichi-kuroyanagi-24b606103/)
+
+---
+*Building the future of AI, from theory to production.*
